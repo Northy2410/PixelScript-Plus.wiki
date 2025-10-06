@@ -1,6 +1,7 @@
-Welcome to the PixelScript+ wiki!
-
+# Welcome to the PixelScript+ wiki!
 The place to find out all the features of PixelScript+
 
+<img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/bd3e4c66-cd67-4377-ba15-cb5964ccc6e7" />
+
 All the versions on the wiki:
-[Version 1.3](url)
+* [Version 1.3](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.3)
