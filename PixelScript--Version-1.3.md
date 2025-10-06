@@ -16,7 +16,7 @@ This version of PixelScript+ brings these new features:
 
 **Installing the app:**
 -
-1. Head to the releases page on GitHub (`https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3`) and download the installer.
+1. Head to the releases page on GitHub [here](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3) and download the installer.
 2. After downloading, open the installer on your computer and follow the steps until it's installed.
 
 After the install, you should see an icon on your desktop that will open PixelScript+.
