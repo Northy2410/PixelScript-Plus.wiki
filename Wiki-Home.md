@@ -5,3 +5,4 @@ The place to find out all the features of PixelScript+
 
 All the versions on the wiki:
 * [Version 1.3](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.3)
+* [Version 1.2](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript-Version-1.2)
