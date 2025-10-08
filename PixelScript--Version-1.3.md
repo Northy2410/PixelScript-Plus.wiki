@@ -3,7 +3,7 @@ PixelScript+ Version 1.3
 <img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/aa3dd868-a78c-4541-ba15-dbcd408cef8e" />
 
 >[!IMPORTANT]
->There is an issue in this update that I could not fix for now, to know how to troubleshoot visit the releases page and follow the steps.
+>There is an issue in this update that I could not fix for now, to know how to troubleshoot visit the [releases page](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3) and follow the steps.
 
 This version of PixelScript+ brings these new features:
 
