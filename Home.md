@@ -8,3 +8,4 @@ All the versions on the wiki:
 * [Version 1.3](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.3)
 * [Version 1.2](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript-Version-1.2)
 * [Version 1.1](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript-Version-1.1)
+* [Version 1.0](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript-Version-1.0)
