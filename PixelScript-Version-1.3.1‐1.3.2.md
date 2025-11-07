@@ -19,7 +19,9 @@ Software updates no longer check for updates when starting the app. We have now 
 
 How to install PixelScript+ V1.3.1 / V1.3.2
 -
-1. Go to the [1.3.1 releases page](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3.1) or [1.3.2 releases page](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3.2) and install the .exe file.
-2. Once downloaded open the file and follow the steps to installation.
+1. Go to the [1.3.1 releases page](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3.1) and install the .exe file.
 
+(if your installing [1.3.2 releases page](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.3.2) download the .zip (no installer) or the .exe (installer) file)
+
+2. Once downloaded open the file and follow the steps to installation.
 and after these steps you will have PixelScript+ installed.
