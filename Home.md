@@ -6,7 +6,7 @@ The place to find out all the features of PixelScript+
 ---
 
 ### Check out the Website:
-[PixelScript+ Website](www.pixelscriptplus.co.uk)
+[PixelScript+ Website](https://www.pixelscriptplus.co.uk)
 
 ---
 
