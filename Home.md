@@ -10,6 +10,11 @@ The place to find out all the features of PixelScript+
 
 ---
 
+Extra Features:
+* [Plugins](https://github.com/Northy2410/PixelScript-Plus/wiki/Plugins-info-and-List)
+
+---
+
 All the versions on the wiki:
 * [Version 1.5](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.5)
 * [Version 1.4](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.4)
