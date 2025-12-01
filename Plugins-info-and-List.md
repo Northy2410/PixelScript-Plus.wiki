@@ -23,4 +23,4 @@ In the settings, you will find a new button which shows all of the Installed Plu
 
 ## List of Available Plugins to download
 
-* [Upgraded Maths](https://github.com/Northy2410/PixelScript-Plus-Plugins/releases/download/1/PixelScript+.Upgraded.Maths.Plugin.Installer.exe)
+* [Upgraded Maths](https://github.com/Northy2410/PixelScript-Plus-Plugins/releases/download/1/PixelScript+.Upgraded.Maths.Plugin.Installer.exe) - Adds tons of new Math Functions, including a Scientific Calculator
