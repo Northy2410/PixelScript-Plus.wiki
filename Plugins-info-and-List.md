@@ -23,5 +23,4 @@ In the settings, you will find a new button which shows all of the Installed Plu
 
 ## List of Available Plugins to download
 
-> [!NOTE]
-> There are currently no Plugins available to download. When there are plugins ready to be downloaded, the downloads will be on this page.
+* [Upgraded Maths](https://github.com/Northy2410/PixelScript-Plus-Plugins/releases/download/1/PixelScript+.Upgraded.Maths.Plugin.Installer.exe)
