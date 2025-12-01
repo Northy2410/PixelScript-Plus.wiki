@@ -9,7 +9,7 @@ The following features have been added in this update:
 |---------|--------------------|
 | Expanded Help Menu | Allows users to use more help features. |
 | Keyboard Shortcuts | Users can now use key combinations to do certain functions |
-| Plugins | Users can now install community created scripts that add features to PixelScript+ |
+| [Plugins](https://github.com/Northy2410/PixelScript-Plus/wiki/Plugins-info-and-List) | Users can now install community created scripts that add features to PixelScript+ |
 
 How to install PixelScript+ V1.5
 -
