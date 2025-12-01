@@ -9,10 +9,6 @@ The following features have been added in this update:
 |---------|--------------------|
 | Help Menu | Allows users to report bugs or suggest a feature |
 
-Software update changes
--
-Software updates no longer check for updates when starting the app. We have now added a new button to the settings menu to check for updates.
-
 How to install PixelScript+ V1.3.1 / V1.3.2
 -
 1. Go to the [1.4 releases page](https://github.com/Northy2410/PixelScript-Plus/releases/tag/V1.4) and install the .exe or the .zip file.
