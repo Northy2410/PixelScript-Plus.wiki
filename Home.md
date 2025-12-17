@@ -16,6 +16,7 @@ Extra Features:
 ---
 
 All the versions on the wiki:
+* [Version 1.6](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript-Version-1.6)
 * [Version 1.5](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.5)
 * [Version 1.4](https://github.com/Northy2410/PixelScript-Plus/wiki/PixelScript--Version-1.4)
 * [Version 1.3.1 / 1.3.2](https://github.com/Leaf-Technologies/PixelScript-Plus/wiki/PixelScript-Version-1.3.1%E2%80%901.3.2)
